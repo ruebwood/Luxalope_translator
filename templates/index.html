@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<title>LingoLope</title>
+	<style>
+		body {
+			font-family: Comicsans;
+			background: #FFEE8C;
+			color: black;
+			max-width: 700px;
+			margin: 20px auto;
+			padding: 20px;
+		}
+
+		textarea {
+			background: #9ECAE1;
+			width: 100%;
+			height: 200px;
+			padding: 12;
+			box-sizing: box medium;
+			font-size: 24px;
+		}
+
+		button {
+			width: 100%;
+			padding: 14px;
+			margin-top: 12px;
+			background: #9ECAE1;
+			color: black;
+			border: none;
+			cursor: pointer;
+			font-size: 24px;
+		}
+
+		.result {
+			background: #9ECAE1;
+			padding: 20px;
+			margin-top: 20px;
+			min-height: 300px;
+			overflow-wrap: anywhere;
+			font-size: 24px;
+		}
+	</style>
+</head>
+
+<body>
+
+<h1>LingoLope</h1>
+
+<form method="POST">
+
+	<h3>English</h3>
+
+	<textarea name="text"
+		placeholder="NON-LUXALOPE">{{ original }}</textarea>
+
+	<button type="submit">Lopeify</button>
+
+</form>
+
+<h3>Luxalope</h3>
+
+<div class="result">{{ result }}</div>
+
+</body>
+</html>
